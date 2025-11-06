@@ -1,0 +1,8 @@
+- [1. Definición del Problema](#1-definición-del-problema)
+- [2. Objetivo General y Específicos](#2-objetivo-general-y-específicos)
+- [3. Requerimientos Funcionales](#3-requerimientos-funcionales)
+- [4. Requerimientos No Funcionales](#4-requerimientos-no-funcionales)
+- [5. Historias de Usuario](#5-historias-de-usuario)
+- [6. Pantallas por Integrante](#6-pantallas-por-integrante)
+- [7. Mockups](#7-mockups)
+- [8. Subida a GitHub (Wiki)](#8-subida-a-github-wiki)
