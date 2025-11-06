@@ -5,4 +5,3 @@
 - [5. Historias de Usuario](#5-historias-de-usuario)
 - [6. Pantallas por Integrante](#6-pantallas-por-integrante)
 - [7. Mockups](#7-mockups)
-- [8. Subida a GitHub (Wiki)](#8-subida-a-github-wiki)
