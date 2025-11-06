@@ -5,7 +5,7 @@
 | Registro de Usuario | Creación de cuenta. |
 | Lista de Rutinas | Visualización de rutinas creadas. |
 
-### 👤 Integrante 2 – *Compañero*
+### 👤 Integrante 2 – *Miguel Lema*
 | Pantalla | Descripción |
 |---------|-------------|
 | Crear Rutina | Formulario para crear rutina y ejercicios. |
