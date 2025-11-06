@@ -1,1 +1,6 @@
-La mayoría de estudiantes y personas que desean ejercitarse no llevan un registro organizado de sus rutinas, series y progreso. Esto genera falta de seguimiento, desmotivación y baja adherencia al entrenamiento. Actualmente, usan notas dispersas o memorizan la rutina, lo que dificulta medir resultados.
+Los usuarios de banca digital necesitan una herramienta móvil **simple y segura** para:
+- Visualizar **ingresos** y **transacciones** en tiempo real.
+- **Simular** y **solicitar préstamos** de forma transparente.
+- Administrar su cuenta con **autenticación confiable** (registro, login y restablecimiento).
+ 
+Los sistemas actuales suelen ser complejos, poco claros en costos/tasas y con flujos de autenticación confusos, afectando la **confianza** y la **adopción**.
