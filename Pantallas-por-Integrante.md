@@ -1,13 +1,11 @@
-### 👤 Integrante 1 – *Luis Vera*
-| Pantalla | Descripción |
-|---------|-------------|
-| Inicio de Sesión | Formulario para ingresar a la aplicación. |
-| Registro de Usuario | Creación de cuenta. |
-| Lista de Rutinas | Visualización de rutinas creadas. |
+### 👤 Integrante 1 – *Luis*
+1. **Auth**: Login / Registro / Restablecer (un mismo flujo con tabs o pantallas encadenadas).
+2. **Home / Resumen**: saldo, dinero entrante, accesos rápidos.
+3. **Transacciones**: lista + filtro + detalle.
 
-### 👤 Integrante 2 – *Miguel Lema*
-| Pantalla | Descripción |
-|---------|-------------|
-| Crear Rutina | Formulario para crear rutina y ejercicios. |
-| Registrar Entrenamiento | Marcar día entrenado. |
-| Estadísticas / Progreso | Visualización de métricas. |
+### 👤 Integrante 2 – *Compañero*
+4. **Simulador de Préstamo**: formulario + resultado (cuota/total).
+5. **Solicitud de Préstamo**: captura de datos + envío + confirmación.
+6. **Mis Préstamos**: listado + estados + detalle.
+
+> Con esto se cumplen **6 pantallas** (3 por integrante) y todos los RF.
