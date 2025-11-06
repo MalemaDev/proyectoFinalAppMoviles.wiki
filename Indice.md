@@ -5,4 +5,4 @@
 - [5. Historias de Usuario](https://github.com/MalemaDev/proyectoFinalAppMoviles/wiki/Historias-de-Usuario)
 - [6. Pantallas por Integrante](https://github.com/MalemaDev/proyectoFinalAppMoviles/wiki/Pantallas-por-Integrante)
 - [7. Mockups](https://github.com/MalemaDev/proyectoFinalAppMoviles/wiki/Mockups)
-- [8. Subida a GitHub (Wiki)](https://github.com/MalemaDev/proyectoFinalAppMoviles/wiki/Subida-a-GitHub-(Wiki))
+
