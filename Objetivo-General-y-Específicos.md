@@ -1,15 +1,9 @@
-Objetivo General
+### 🎯 Objetivo General
+Desarrollar una aplicación móvil que permita a los usuarios crear, registrar y monitorear sus rutinas de ejercicio de forma sencilla, práctica y accesible.
 
-Desarrollar una aplicación móvil que permita registrar, visualizar y monitorear rutinas de ejercicio de forma intuitiva, accesible y organizada.
-
-Objetivos Específicos
-
-Permitir al usuario crear y guardar rutinas personalizadas.
-
-Registrar ejercicios realizados diariamente.
-
-Mostrar estadísticas básicas de progreso.
-
-Facilitar una interfaz simple y fácil de usar.
-
-Motivar la constancia mediante seguimiento visual.
+### 🔹 Objetivos Específicos
+1. Permitir la creación de rutinas de ejercicio personalizadas.
+2. Registrar cada día ejercitado para promover la constancia.
+3. Mostrar estadísticas básicas del avance físico.
+4. Facilitar una interfaz clara e intuitiva.
+5. Mantener el registro de datos aun sin conexión.
