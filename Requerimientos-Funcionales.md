@@ -1,12 +1,12 @@
 | ID | Requerimiento |
-|----|--------------|
-| RF01 | El sistema debe permitir registrar un nuevo usuario. |
-| RF02 | El usuario debe poder iniciar y cerrar sesión. |
-| RF03 | El usuario podrá crear nuevas rutinas. |
-| RF04 | El usuario podrá agregar ejercicios a una rutina creada. |
-| RF05 | El sistema debe permitir registrar la realización de una rutina en un día específico. |
-| RF06 | El sistema mostrará el historial de días entrenados. |
-| RF07 | El usuario puede editar o eliminar rutinas. |
-| RF08 | El sistema debe mostrar estadísticas básicas del progreso. |
-| RF09 | El sistema debe validar y mostrar mensajes claros de error y éxito. |
-| RF10 | El sistema debe almacenar los datos en almacenamiento local o nube. |
+|----|---------------|
+| RF01 | Registro de usuario con email, contraseña y validaciones (mín. 8 chars, 1 mayúscula, 1 número). |
+| RF02 | Inicio de sesión y cierre de sesión seguros. |
+| RF03 | Restablecimiento de contraseña (flujo por email/código temporal simulado). |
+| RF04 | Visualizar **saldo** y **dinero entrante** (últimos ingresos). |
+| RF05 | Listar **transacciones** con filtros por fecha/tipo (ingreso/egreso). |
+| RF06 | Ver **detalle** de transacción (monto, fecha, categoría, referencia). |
+| RF07 | **Simulador de préstamo** (monto, plazo, tasa; cálculo de cuota total). |
+| RF08 | **Solicitar préstamo** y registrar estado (pendiente, aprobado, rechazado). |
+| RF09 | Ver **historial de préstamos** y su estado; detalle de cada uno. |
+| RF10 | **Notificaciones** in-app de eventos clave (aprobación, abono, recordatorio). |
