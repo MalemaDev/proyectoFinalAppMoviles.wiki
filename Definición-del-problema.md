@@ -1,0 +1,1 @@
+Actualmente, la Mediateca carece de una app móvil unificada para consultar disponibilidad y reservar libros, equipos y salas. Esto genera colas, doble registro, baja trazabilidad y pérdida de tiempo para usuarios y personal. Se requiere una aplicación móvil que permita búsqueda, reservas y seguimiento con autenticación institucional y notificaciones.
