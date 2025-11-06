@@ -1,4 +1,4 @@
-- [1. Definición del Problema](#Definición-del-problema)
+- [1. Definición del Problema](/Definición-del-problema)
 - [2. Objetivo General y Específicos](#objetivo-general-y-específicos)
 - [3. Requerimientos Funcionales](#requerimientos-funcionales)
 - [4. Requerimientos No Funcionales](#requerimientos-no-funcionales)
